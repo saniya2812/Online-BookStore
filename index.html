@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Bookstore Dashboard</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <header>
+        <h1>Online Bookstore</h1>
+        <nav>
+            <a href="login.html">Home</a>
+            <a href="catalog.html">Catalog</a>
+            <a href="orders.html">My Orders</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Search for books..." id="search-input">
+        <button type="button" onclick="searchBooks()">Search</button>
+        <a href="search.html" class="search-link">Go to Search Page</a>
+    </div>
+
+    <div class="categories">
+        <h2>Browse Categories</h2>
+        <a href="fiction.html">Fiction</a>
+        <a href="nonfiction.html">Non-Fiction</a>
+        <a href="children.html">Children's Books</a>
+        <a href="fantasy.html">Fantasy</a>
+        <a href="mystery.html">Mystery</a>
+    </div>
+
+    <div class="container">
+        <h2>Featured Books</h2>
+        <div class="book">
+            <img src="https://via.placeholder.com/200" alt="Book 1">
+            <h3>Book Title 1</h3>
+            <p>Price: $12.99</p>
+            <button onclick="addToCart('Book Title 1')">Add to Cart</button>
+        </div>
+        <div class="book">
+            <img src="https://via.placeholder.com/200" alt="Book 2">
+            <h3>Book Title 2</h3>
+            <p>Price: $18.99</p>
+            <button onclick="addToCart('Book Title 2')">Add to Cart</button>
+        </div>
+        <div class="book">
+            <img src="https://via.placeholder.com/200" alt="Book 3">
+            <h3>Book Title 3</h3>
+            <p>Price: $9.99</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="book">
+            <img src="https://via.placeholder.com/200" alt="Book 4">
+            <h3>Book Title 4</h3>
+            <p>Price: $14.99</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="book">
+            <img src="https://via.placeholder.com/200" alt="Book 5">
+            <h3>Book Title 5</h3>
+            <p>Price: $6.99</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Online Bookstore. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script> 
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders</title>
+    <link rel="stylesheet" href="orders-styles.css"> 
+</head>
+<body>
+    <header>
+        <h1>My Orders</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalog.html">Catalog</a>
+            <a href="orders.html">My Orders</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="order-history">
+        <h2>Order History</h2>
+        <div class="order-item">
+            <p><strong>Order #12345</strong> - Date: 2024-10-15</p>
+            <p>Book Title 1, Book Title 2</p>
+            <p>Total: $29.99</p>
+            <button onclick="viewOrderDetails(12345)">View Details</button>
+        </div>
+        <div class="order-item">
+            <p><strong>Order #12346</strong> - Date: 2024-11-01</p>
+            <p>Book Title 3</p>
+            <p>Total: $15.99</p>
+            <button onclick="viewOrderDetails(12346)">View Details</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Online Bookstore. All rights reserved.</p>
+    </footer>
+
+    <script src="orders-script.js"></script> 
+</body>
+</html>

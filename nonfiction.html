@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Fiction Books</title>
+    <link rel="stylesheet" href="nonfiction-styles.css"> 
+</head>
+<body>
+    <header>
+        <h1>Non-Fiction Books</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalog.html">Catalog</a>
+            <a href="orders.html">My Orders</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="nonfiction-container">
+        <h2>Explore Our Non-Fiction Collection</h2>
+        <div class="nonfiction-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>Sapiens: A Brief History of Humankind</h3>
+            <p>by Yuval Noah Harari</p>
+            <p>Price: $18.99</p>
+            <button onclick="addToCart('Sapiens')">Add to Cart</button>
+        </div>
+        <div class="nonfiction-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>Becoming</h3>
+            <p>by Michelle Obama</p>
+            <p>Price: $15.99</p>
+            <button onclick="addToCart('Becoming')">Add to Cart</button>
+        </div>
+        <div class="nonfiction-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>Educated</h3>
+            <p>by Tara Westover</p>
+            <p>Price: $14.99</p>
+            <button onclick="addToCart('Educated')">Add to Cart</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Online Bookstore. All rights reserved.</p>
+    </footer>
+
+    <script src="nonfiction-script.js"></script> 
+</body>
+</html>

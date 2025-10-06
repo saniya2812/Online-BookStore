@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mystery Books</title>
+    <link rel="stylesheet" href="mystery-styles.css"> 
+</head>
+<body>
+    <header>
+        <h1>Mystery Books</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalog.html">Catalog</a>
+            <a href="orders.html">My Orders</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="mystery-container">
+        <h2>Uncover the Secrets</h2>
+        <div class="mystery-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>Gone Girl</h3>
+            <p>by Gillian Flynn</p>
+            <p>Price: $14.99</p>
+            <button onclick="addToCart('Gone Girl')">Add to Cart</button>
+        </div>
+        <div class="mystery-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>The Girl with the Dragon Tattoo</h3>
+            <p>by Stieg Larsson</p>
+            <p>Price: $13.99</p>
+            <button onclick="addToCart('The Girl with the Dragon Tattoo')">Add to Cart</button>
+        </div>
+        <div class="mystery-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>The Da Vinci Code</h3>
+            <p>by Dan Brown</p>
+            <p>Price: $18.99</p>
+            <button onclick="addToCart('The Da Vinci Code')">Add to Cart</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Online Bookstore. All rights reserved.</p>
+    </footer>
+
+    <script src="mystery-script.js"></script> 
+</body>
+</html>

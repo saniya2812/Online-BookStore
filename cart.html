@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart</title>
+    <link rel="stylesheet" href="cart-styles.css"> 
+</head>
+<body>
+    <header>
+        <h1>My Cart</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalog.html">Catalog</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="cart-container" id="cart-items">
+        <div class="product" onclick="openPaymentModal({ name: 'Sample Product 1', price: 29.99 })">
+            <img src="https://via.placeholder.com/200" alt="Sample Product 1">
+            <h3>Sample Product 1</h3>
+            <p>Price: $29.99</p>
+            <button>View Payment</button>
+        </div>
+        <div class="product" onclick="openPaymentModal({ name: 'Sample Product 2', price: 39.99 })">
+            <img src="https://via.placeholder.com/200" alt="Sample Product 2">
+            <h3>Sample Product 2</h3>
+            <p>Price: $39.99</p>
+            <button>View Payment</button>
+        </div>
+    </div>
+
+    <div class="payment-modal" id="payment-modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Payment</h2>
+            <form id="payment-form">
+                <label for="card-number">Card Number:</label>
+                <input type="text" id="card-number" name="card-number" required>
+
+                <label for="expiry-date">Expiry Date:</label>
+                <input type="text" id="expiry-date" name="expiry-date" required placeholder="MM/YY">
+
+                <label for="cvv">CVV:</label>
+                <input type="text" id="cvv" name="cvv" required>
+
+                <h3>Total: <span id="total-price">$0.00</span></h3>
+                <button type="button" onclick="processPayment()">Pay Now</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Online Bookstore. All rights reserved.</p>
+    </footer>
+
+    <script src="cart-script.js"></script> 
+</body>
+</html>

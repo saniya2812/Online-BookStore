@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f3f3f3;
+}
+
+header {
+    background-color: #663399;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+nav {
+    margin: 10px 0;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.fantasy-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.fantasy-container h2 {
+    color: #663399;
+    margin-bottom: 20px;
+}
+
+.fantasy-item {
+    display: inline-block;
+    width: 200px;
+    margin: 15px;
+    padding: 15px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.fantasy-item:hover {
+    transform: scale(1.05);
+}
+
+.fantasy-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.fantasy-item h3 {
+    color: #333;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #8a2be2;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #7a1bb8;
+}
+
+.footer {
+    background-color: #663399;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 20px;
+}

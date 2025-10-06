@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiction Books</title>
+    <link rel="stylesheet" href="fiction-styles.css"> 
+</head>
+<body>
+    <header>
+        <h1>Fiction Books</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalog.html">Catalog</a>
+            <a href="orders.html">My Orders</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="fiction-container">
+        <h2>Explore Our Fiction Collection</h2>
+        <div class="fiction-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>The Great Gatsby</h3>
+            <p>by F. Scott Fitzgerald</p>
+            <p>Price: $14.99</p>
+            <button onclick="addToCart('The Great Gatsby')">Add to Cart</button>
+        </div>
+        <div class="fiction-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>To Kill a Mockingbird</h3>
+            <p>by Harper Lee</p>
+            <p>Price: $12.99</p>
+            <button onclick="addToCart('To Kill a Mockingbird')">Add to Cart</button>
+        </div>
+        <div class="fiction-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>1984</h3>
+            <p>by George Orwell</p>
+            <p>Price: $10.99</p>
+            <button onclick="addToCart('1984')">Add to Cart</button>
+        </div>
+        
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Online Bookstore. All rights reserved.</p>
+    </footer>
+
+    <script src="fiction-script.js"></script> 
+</html>

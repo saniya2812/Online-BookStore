@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantasy Books</title>
+    <link rel="stylesheet" href="fantasy-styles.css">
+</head>
+<body>
+    <header>
+        <h1>Fantasy Books</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalog.html">Catalog</a>
+            <a href="orders.html">My Orders</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="fantasy-container">
+        <h2>Explore Magical Worlds</h2>
+        <div class="fantasy-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>The Hobbit</h3>
+            <p>by J.R.R. Tolkien</p>
+            <p>Price: $14.99</p>
+            <button onclick="addToCart('The Hobbit')">Add to Cart</button>
+        </div>
+        <div class="fantasy-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>Harry Potter and the Goblet of Fire</h3>
+            <p>by J.K. Rowling</p>
+            <p>Price: $15.99</p>
+            <button onclick="addToCart('Harry Potter and the Goblet of Fire')">Add to Cart</button>
+        </div>
+        <div class="fantasy-item">
+            <img src="https://via.placeholder.com/150" alt="Book Cover">
+            <h3>Game of Thrones</h3>
+            <p>by George R.R. Martin</p>
+            <p>Price: $19.99</p>
+            <button onclick="addToCart('Game of Thrones')">Add to Cart</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Online Bookstore. All rights reserved.</p>
+    </footer>
+
+    <script src="fantasy-script.js"></script> 
+</body>
+</html>

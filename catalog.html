@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookstore Catalog</title>
+    <link rel="stylesheet" href="catalog-styles.css"> 
+</head>
+<body>
+    <header>
+        <h1>Our Book Catalog</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalog.html">Catalog</a>
+            <a href="orders.html">My Orders</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Search in catalog..." id="catalog-search-input">
+        <button type="button" onclick="searchCatalog()">Search</button>
+    </div>
+
+    <div class="catalog-container">
+        <h2>Explore Our Collection</h2>
+        <div class="book-item">
+            <img src="https://via.placeholder.com/150" alt="Book 1">
+            <h3>Book Title 1</h3>
+            <p>Author: Author Name</p>
+            <p>Price: $14.99</p>
+            <button onclick="addToCart('Book Title 1')">Add to Cart</button>
+        </div>
+        <div class="book-item">
+            <img src="https://via.placeholder.com/150" alt="Book 2">
+            <h3>Book Title 2</h3>
+            <p>Author: Author Name</p>
+            <p>Price: $19.99</p>
+            <button onclick="addToCart('Book Title 2')">Add to Cart</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Online Bookstore. All rights reserved.</p>
+    </footer>
+
+    <script src="catalog-script.js"></script>
+</body>
+</html>
